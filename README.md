@@ -108,3 +108,11 @@ gates, and workflow transfer today; the constants don't yet.
 上面的实验：同一份生产级设计 handoff 原封不动喂给三个 AI 设计系统——Claude Design 是已上线的生产基准
 （工程规格外露拿了满分），两个开放管线挑战者盲评 91 / 82，各有单项胜场（K3 的结算爆发两轮盲评都是全场
 最佳）。最大的教训与模型无关：**输入的工程质量 > 模型差异；生成不是瓶颈，验收才是。**
+
+---
+
+## License
+
+This project is licensed under **MITNC-1.0 (MIT + NO CLAUDE)**. See [LICENSE](LICENSE).
+
+本项目采用 **MITNC-1.0（MIT + NO CLAUDE）** 许可，详见 [LICENSE](LICENSE)。
